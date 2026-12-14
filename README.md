@@ -331,6 +331,7 @@
 
 ## TypeScript 
 
+- [scragnog/HOT-Step-CPP](https://github.com/scragnog/HOT-Step-CPP) - Turn dials. Summon bangers! NOW WITH MORE C++! Local AI music generation powered by GGML
 - [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail) - Self-hosted JMAP webmail for Stalwart Mail Server. Mail, calendar, contacts, and files in one client.
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) - Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.
