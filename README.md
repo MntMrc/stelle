@@ -46,6 +46,7 @@
 
 ## C 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [V4bel/ITScape](https://github.com/V4bel/ITScape) - 
 - [v12-security/pocs](https://github.com/v12-security/pocs) - poc it like it's hot
 - [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag) - 
